@@ -7,4 +7,4 @@ window.KAZOKU_API = 'https://script.google.com/macros/s/AKfycby1yuxhAdEjfyx8c7_P
  *   - l'identificador d'un vídeo o directe: '8VFra_zCzAA'
  *   - l'identificador d'un canal (comença per UC): mostra el directe actiu del canal
  * Deixa-ho buit ('') per amagar el vídeo. */
-window.KAZOKU_VIDEO = 'Y53K1dakbw0';
+window.KAZOKU_VIDEO = 'SYuIohF2ni1DyItS';
